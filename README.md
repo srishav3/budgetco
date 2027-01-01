@@ -362,12 +362,6 @@ BudgetCo uses the **Supabase JavaScript client** as its data access layer rather
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 <div align="center">
 
 **Built with precision, not just passion.**
